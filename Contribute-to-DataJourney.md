@@ -14,7 +14,7 @@ Your contributions help expand and refine the ecosystem, ensuring it remains ope
 
 - If you run into issues setting up or running workflows (Pixi tasks), please open an [issue](https://github.com/DataJourneyHQ/DataJourney/issues/new/choose).
 - Look for issues tagged good-first-issue if you're new to contributing.
-- Have an idea for a new feature? Let's brainstorm [here](https://github.com/DataJourneyHQ/DataJourney/discussions/new?category=ideas) 
+- Have an idea for a new feature? Let's brainstorm [here](https://github.com/DataJourneyHQ/DataJourney/discussions/145) 
 
 ### 💡 Thinking Through a New Feature
 Before proposing a new feature, let's ask few questions to self:
