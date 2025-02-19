@@ -30,6 +30,7 @@ Before proposing a new feature, let's ask few questions to self:
 - Create a Fork of the repository & create a branch for your changes.
 - Follow the project structure to ensure consistency.
 - Clear commit messages are lovely
+- Green CI == healthy vibes
 - Submit a PR, don't forget to [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) the issue(s). 
 - Phew, now the final part "we wait for the feedback to flow". Please be patient, in the background there are humans working hard 😇
 
