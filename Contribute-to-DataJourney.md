@@ -34,3 +34,14 @@ Before proposing a new feature, let's ask few questions to self:
 - Submit a PR, don't forget to [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) the issue(s). 
 - Phew, now the final part "we wait for the feedback to flow". Please be patient, in the background there are humans working hard 😇
 
+#### 🚦 Important Housekeeping Documentation
+
+| Document | Purpose | When to Use | Audience |
+|----------|---------|-------------|----------|
+| [SECURITY.md](SECURITY.md) | Security vulnerability reporting and policies | Found a security issue or want to understand our security practices | Developers, security researchers, users |
+| [INCIDENT_RESPONSE.md](INCIDENT_RESPONSE.md) | Emergency response procedures and contact information | System outages, security incidents, or operational issues | Maintainers, contributors, incident responders |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community guidelines and behavioral expectations | Always - sets community standards and reporting procedures | Everyone in the community |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines and getting started information | Ready to contribute code, documentation, or report issues | New and existing contributors |
+
+> [!NOTE]
+> These documents contain essential project governance information. Bookmark them for quick reference during development and community participation.
