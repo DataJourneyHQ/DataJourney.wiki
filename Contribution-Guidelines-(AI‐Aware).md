@@ -24,3 +24,18 @@ Regardless of how a contribution is created (manual, AI-assisted, or collaborati
 - Use of issues/discussions for exploration and design alignment
 - Honest and clear disclosure
 
+
+### DataJourney: AI Contribution Disclosure
+
+| Section | What to Provide | Example |
+|-------|----------------|---------|
+| **Intent and goal** | What outcome were you aiming for? | Make the workflow easier for first-time contributors to run locally |
+| **Type of work** | Nature of the contribution (one or more) | Workflow design, code generation, refactor |
+| **How AI was used** | Role played by AI in the process | Used as a drafting assistant to generate an initial GHA workflow |
+| **Models used** | Models involved, if any | GPT, open source LLMs |
+| **Prompt (optional)** | Prompt or concise summary of instruction. | Generate a minimal GHA for running tests on pull requests |
+| **AI-generated output** | Rough estimate of AI-generated artifacts | ~120 lines generated; 40% used as-is, 50% modified |
+| **Human decisions** | Key manual decisions or trade-offs | Renamed steps for clarity |
+| **Notes for reviewers** | Assumptions, risks, or limitations | ----- |
+
+
