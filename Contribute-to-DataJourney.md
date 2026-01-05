@@ -9,6 +9,7 @@ Your contributions help expand and refine the ecosystem, ensuring it remains ope
 
 - Check out the [Getting Started Guide](https://github.com/DataJourneyHQ/DataJourney?tab=readme-ov-file#%EF%B8%8F-quickly-getting-started-with-datajourney).
 - Read through the [Code of Conduct (CoC)](https://github.com/DataJourneyHQ/DataJourney?tab=coc-ov-file#readme). We enforce not just chat :)
+- DataJourney [Contribution Guidelines (AI‐Aware)](https://github.com/DataJourneyHQ/DataJourney/wiki/Contribution-Guidelines-(AI%E2%80%90Aware))
 
 2️⃣ Setting Up & Troubleshooting
 
