@@ -1,7 +1,6 @@
 ### 💜 About DJ, just once more
 
-DataJourney is built on the principle of navigating the complex world of data tooling and creating a harmonious data system to work with. 
-Your contributions help expand and refine the ecosystem, ensuring it remains open, efficient, and community-driven.
+DataJourney is a design-first open-source data management toolkit that teaches you how to assemble cohesive data systems from individual components.Your contributions help expand and refine the ecosystem, ensuring it remains open, efficient, and community-driven.
 
 ### 💫 Getting started 
 
